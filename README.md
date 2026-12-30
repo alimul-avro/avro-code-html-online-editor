@@ -31,7 +31,7 @@ A modern, responsive web-based HTML code editor. Write, run, copy, and download 
 ## 🚀 Getting Started
 
 1. **Clone or Download this Repository**
-2. **Open `Index.html` in your browser**
+2. **Open `index.html` in your browser**
 3. Start coding!
 
 ---
@@ -66,17 +66,8 @@ A modern, responsive web-based HTML code editor. Write, run, copy, and download 
 ## 📁 File Structure
 
 ```
-Index.html   # Main HTML file (all code, styles, and scripts included)
+index.html   # Main HTML file (all code, styles, and scripts included)
 ```
-
----
-
-## 📸 Screenshot
-
-<!--
-Add a screenshot here if you wish:
-![Screenshot of the HTML Online Editor](screenshot.png)
--->
 
 ---
 
