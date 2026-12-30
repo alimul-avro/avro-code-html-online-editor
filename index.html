@@ -183,7 +183,7 @@
         </div>
         <textarea id="code-editor"></textarea>
         <div class="output-container">
-            <iframe id="output"></iframe>
+            <iframe id="output" title="Preview" sandbox="allow-scripts allow-forms allow-modals"></iframe>
         </div>
     </div>
 
@@ -239,12 +239,7 @@
 </html>`);
 
         function runCode() {
-            try {
-                const code = editor.getValue();
-                output.srcdoc = code;
-            } catch (error) {
-                output.contentDocument.body.innerHTML = `<span style="color:red">${error.message}</span>`;
-            }
+            output.srcdoc = editor.getValue();
         }
 
         function saveFileLocally() {
