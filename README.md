@@ -1,4 +1,16 @@
-# HTML Online Editor by AVRO
+<h1 align="center">💻 HTML Online Editor by AVRO</h1>
+
+<p align="center">
+  <strong>Lightweight browser-based HTML/CSS/JS live code editor with instant preview</strong><br />
+  Single-file zero-dependency web app for rapid prototyping and learning
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Stack-HTML5%20%C2%B7%20CSS3%20%C2%B7%20JS-e34f26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/Setup-Single%20HTML%20File-10b981?style=for-the-badge" alt="Single File" />
+</p>
+
+---
 
 A modern, responsive web-based HTML code editor. Write, run, copy, and download HTML code instantly in your browser. Powered by [CodeMirror](https://codemirror.net/).
 
