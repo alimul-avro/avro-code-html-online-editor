@@ -1,0 +1,23 @@
+name: Update README
+
+# Puts the newest release notes and the guided tour from alimul-avro.github.io into README.md.
+# It runs when a release is published, by hand or by a workflow, and once a day.
+on:
+  release:
+    types: [published, edited]
+  workflow_run:
+    workflows: [Release, Build and Release, Publish release]
+    types: [completed]
+  schedule:
+    - cron: "49 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-readme
+
+jobs:
+  readme:
+    uses: alimul-avro/alimul-avro/.github/workflows/tour.yml@main

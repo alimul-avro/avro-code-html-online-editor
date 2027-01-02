@@ -16,6 +16,14 @@ A modern, responsive web-based HTML code editor. Write, run, copy, and download 
 
 ---
 
+<!-- tour:start (made from the release notes and the tour on alimul-avro.github.io, so edit it there) -->
+## Try it live
+
+Write HTML and preview it straight away. **[Open HTML Editor](https://alimul-avro.github.io/html-editor/)**. It is free and runs in your browser.
+
+<a href="https://alimul-avro.github.io/html-editor/"><img src="https://alimul-avro.github.io/home/img/tool-html-editor.webp" width="560" alt="HTML Editor" /></a>
+<!-- tour:end -->
+
 ## ✨ Features
 
 - **Live HTML Editing:** Write and preview HTML in real-time.
