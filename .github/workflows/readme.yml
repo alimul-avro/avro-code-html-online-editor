@@ -1,8 +1,10 @@
 name: Update README
 
 # Puts the newest release notes and the guided tour from alimul-avro.github.io into README.md.
-# It runs when a release is published, by hand or by a workflow, and once a day.
+# It runs when the code changes, when a release is published, by hand or by a workflow, and once a day.
 on:
+  push:
+    branches: [main]
   release:
     types: [published, edited]
   workflow_run:
@@ -21,3 +23,6 @@ concurrency:
 jobs:
   readme:
     uses: alimul-avro/alimul-avro/.github/workflows/tour.yml@main
+    secrets:
+      # Lets this repository ask the website for a rebuild, and nothing else uses it
+      REBUILD_KEY: ${{ secrets.REBUILD_KEY }}
